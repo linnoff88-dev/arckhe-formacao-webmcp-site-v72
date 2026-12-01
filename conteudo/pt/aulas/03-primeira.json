@@ -96,7 +96,7 @@
         {
           "rot": "Terminal · listar e executar",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/listar.mjs nativo\nnode scripts/executar.mjs nativo buscar_oficinas '{\"tema\":\"webmcp\",\"apenasComVaga\":true}'; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/listar.mjs nativo\nnode scripts/executar.mjs nativo buscar_oficinas '{\"tema\":\"webmcp\",\"apenasComVaga\":true}'; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -121,7 +121,7 @@
         {
           "rot": "Terminal · ensaio com contar_vagas",
           "icone": "caneta",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-webmcp-site/a3; rm -rf $E; mkdir -p $E; cp -r pagina/. $E/\ncat > $E/extras.mjs <<'FIM'\nexport function extras(agenda) {\n  return [{\n    name: 'contar_vagas',\n    description: 'Soma as vagas livres das oficinas de um tema. Só lê: nêo reserva nada.',\n    inputSchema: {\n      type: 'object',\n      properties: { tema: { type: 'string', enum: ['html', 'javascript', 'webmcp', 'mcp'], description: 'Tema da oficina.' } },\n      required: ['tema'],\n      additionalProperties: false\n    },\n    annotations: { readOnlyHint: true },\n    async execute({ tema }) {\n      const lista = agenda.buscar({ tema });\n      return { tema, vagas: lista.reduce((soma, o) => soma + o.vagas, 0) };\n    }\n  }];\n}\nFIM\nPAGINA=$E node scripts/listar.mjs nativo | tail -1\nPAGINA=$E node scripts/executar.mjs nativo contar_vagas '{\"tema\":\"html\"}'; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-webmcp-site/a3; rm -rf $E; mkdir -p $E; cp -r pagina/. $E/\ncat > $E/extras.mjs <<'FIM'\nexport function extras(agenda) {\n  return [{\n    name: 'contar_vagas',\n    description: 'Soma as vagas livres das oficinas de um tema. Só lê: nêo reserva nada.',\n    inputSchema: {\n      type: 'object',\n      properties: { tema: { type: 'string', enum: ['html', 'javascript', 'webmcp', 'mcp'], description: 'Tema da oficina.' } },\n      required: ['tema'],\n      additionalProperties: false\n    },\n    annotations: { readOnlyHint: true },\n    async execute({ tema }) {\n      const lista = agenda.buscar({ tema });\n      return { tema, vagas: lista.reduce((soma, o) => soma + o.vagas, 0) };\n    }\n  }];\n}\nFIM\nPAGINA=$E node scripts/listar.mjs nativo | tail -1\nPAGINA=$E node scripts/executar.mjs nativo contar_vagas '{\"tema\":\"html\"}'; echo \"saída: $?\""
         }
       ],
       "saida": {

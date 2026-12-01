@@ -131,7 +131,7 @@
         {
           "rot": "Terminal · catálogo ruim e o do kit",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/validar-catalogo.mjs catalogos/ruim.mjs; echo \"saída: $?\"\nnode scripts/validar-catalogo.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/validar-catalogo.mjs catalogos/ruim.mjs; echo \"saída: $?\"\nnode scripts/validar-catalogo.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {

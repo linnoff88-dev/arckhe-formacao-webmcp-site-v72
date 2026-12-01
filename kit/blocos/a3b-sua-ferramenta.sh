@@ -1,4 +1,4 @@
-cd ~/projetos/formacao-webmcp-site-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit
 E=${TMPDIR:-/tmp}/ensaio-webmcp-site/a3; rm -rf $E; mkdir -p $E; cp -r pagina/. $E/
 cat > $E/extras.mjs <<'FIM'
 export function extras(agenda) {

@@ -84,7 +84,7 @@
         {
           "rot": "Terminal · native and polyfill",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/declarativa.mjs nativo; echo \"saída: $?\"\nnode scripts/declarativa.mjs polyfill; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/declarativa.mjs nativo; echo \"saída: $?\"\nnode scripts/declarativa.mjs polyfill; echo \"saída: $?\""
         }
       ],
       "saida": {

@@ -55,7 +55,7 @@ Nenhuma. A extensêo "Model Context Tool Inspector" exige chave de API do Gemini
 - Aula 2: além do polyfill, um **modo nativo sem custo** (Chromium do Playwright com a flag de teste) — nêo existia em 19/10 na PESQUISA; medido aqui.
 
 ## As 8 aulas
-Kit: `kit/` no repo. Clonar em `~/projetos/formacao-webmcp-site-v72`; blocos com `cd ~/projetos/formacao-webmcp-site-v72/kit`. Saídas capturadas em 19/10/2026 com `kit/capturar.sh`.
+Kit: `kit/` no repo. Clonar em `~/projetos/formacao-webmcp-site-v72`; blocos com `cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit`. Saídas capturadas em 19/10/2026 com `kit/capturar.sh`.
 
 | # | slug | título | objetivo (≤160) | diagrama | prática → pronto quando |
 |---|---|---|---|---|---|

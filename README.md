@@ -1,8 +1,8 @@
 # WebMCP no seu site ê¢â¬â FormaêÂ§êÂ£o WebMCP, curso 2 de 6
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -15,6 +15,6 @@ Curso aberto e gratuito do ARCKHê AI (formato ARCKHê Learning v7.2, PT/EN/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

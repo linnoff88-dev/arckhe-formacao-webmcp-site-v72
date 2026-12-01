@@ -3,7 +3,7 @@
 Página de exemplo (agenda de oficinas fictícia) com ferramentas WebMCP, fallback e testes. API: `document.modelContext`, rascunho do W3C Web Machine Learning Community Group de **16/10/2026** — experimental, pode mudar. Versões fixadas em 19/10/2026.
 
 ```bash
-cd ~/projetos/formacao-webmcp-site-v72/kit
+cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit
 npm ci && npx playwright install chromium
 node scripts/ambiente.mjs        # a página nos três modos: sem, polyfill, nativo
 node scripts/testar.mjs          # bateria completa (sem modelo, sem API paga)

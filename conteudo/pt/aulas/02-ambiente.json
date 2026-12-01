@@ -74,7 +74,7 @@
         {
           "rot": "Terminal · clonar, instalar e baixar o Chromium",
           "icone": "baixar",
-          "conteudo": "git clone -q https://github.com/linnoff88-dev/formacao-webmcp-site-v72 ~/projetos/formacao-webmcp-site-v72\ncd ~/projetos/formacao-webmcp-site-v72/kit\nnpm ci\nnpx playwright install chromium\necho \"saída: $?\""
+          "conteudo": "git clone -q https://github.com/linnoff88-dev/formacao-webmcp-site-v72 ~/projetos/formacao-webmcp-site-v72\ncd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnpm ci\nnpx playwright install chromium\necho \"saída: $?\""
         }
       ],
       "saida": {
@@ -99,7 +99,7 @@
         {
           "rot": "Terminal · três modos",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/ambiente.mjs; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/ambiente.mjs; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -169,7 +169,7 @@
           "titulo": "E1 · Kit instalado",
           "min": "10 min",
           "texto": "Clone o repositório do curso em ~/projetos e instale o kit com o bloco acima.",
-          "pronto": "O bloco termina em <code>saída: 0</code> e <code>ls ~/projetos/formacao-webmcp-site-v72/kit/pagina/vendor</code> mostra <code>webmcp-polyfill.js</code>."
+          "pronto": "O bloco termina em <code>saída: 0</code> e <code>ls ~/projetos/arckhe-formacao-webmcp-site-v72/kit/pagina/vendor</code> mostra <code>webmcp-polyfill.js</code>."
         },
         {
           "id": "e2",
@@ -286,7 +286,7 @@
         },
         {
           "t": "Kit do curso no GitHub",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-site-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-site-v72/tree/main/kit",
           "icone": "pasta"
         }
       ]

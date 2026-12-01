@@ -80,7 +80,7 @@
         {
           "rot": "Terminal · ciclo no nativo e no polyfill",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/ciclo.mjs nativo; echo \"saída: $?\"\nnode scripts/ciclo.mjs polyfill; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/ciclo.mjs nativo; echo \"saída: $?\"\nnode scripts/ciclo.mjs polyfill; echo \"saída: $?\""
         }
       ],
       "saida": {

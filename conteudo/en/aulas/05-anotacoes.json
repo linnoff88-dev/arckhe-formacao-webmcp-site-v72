@@ -74,7 +74,7 @@
         {
           "rot": "Terminal · annotations and comments",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/listar.mjs nativo\nnode scripts/executar.mjs nativo listar_comentarios '{\"id\":\"of-301\"}'; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/listar.mjs nativo\nnode scripts/executar.mjs nativo listar_comentarios '{\"id\":\"of-301\"}'; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -100,7 +100,7 @@
         {
           "rot": "Terminal · decline and confirm",
           "icone": "terminal",
-          "conteudo": "cd ~/projetos/formacao-webmcp-site-v72/kit\nnode scripts/executar.mjs nativo reservar_vaga '{\"id\":\"of-301\",\"nome\":\"Rita\"}' --recusar; echo \"saída: $?\"\nnode scripts/executar.mjs nativo reservar_vaga '{\"id\":\"of-301\",\"nome\":\"Rita\"}' --confirmar; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-site-v72/kit\nnode scripts/executar.mjs nativo reservar_vaga '{\"id\":\"of-301\",\"nome\":\"Rita\"}' --recusar; echo \"saída: $?\"\nnode scripts/executar.mjs nativo reservar_vaga '{\"id\":\"of-301\",\"nome\":\"Rita\"}' --confirmar; echo \"saída: $?\""
         }
       ],
       "saida": {
