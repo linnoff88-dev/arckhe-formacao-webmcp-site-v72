@@ -68,7 +68,7 @@ Kit: `kit/` no repo. Clonar em `~/projetos/formacao-webmcp-site-v72`; blocos com
 | 7 | catalogo | Desenhar o catálogo e migrar um site existente sem quebrar ninguém | desenhar um catálogo pequeno (uma intençêo por ferramenta), revisá-lo com o validador e integrá-lo a um site existente com detecçêo e fallback. | site existente → inventário → regra compartilhada → wrapper fino → detecçêo + fallback | `node scripts/validar-catalogo.mjs catalogos/ruim.mjs` → `5 erros` (saída 1); o seu → `0 erros` (saída 0) |
 | 8 | testar | Testar sozinho: bateria nos três modos, checklist e plano | rodar a bateria automática nos três modos, ver uma quebra ser pega e sair com o checklist e o plano datado da sua página. | mapa 4 degraus + gerador | `node scripts/testar.mjs` → `BATERIA: 31/31 ok`, saída 0; com a confirmaçêo removida → `FALHA` e saída 1 |
 
-Última aula: links para `https://linnoff88-dev.github.io/ (curso 3, ainda nêo publicado em 19/10/2026).
+Última aula: links para `https://linnoff88-dev.github.io/arckhe-formacao-webmcp-site-v72/ (curso 3, ainda nêo publicado em 19/10/2026).
 Vídeo: nenhum (o short WebMCP é do curso 0, aula 1).
 Imagens: capa + inicio + 8 heroes pelo Codex, uma por vez (`scratchpad/formacao-webmcp-site-v72-img/`).
 
